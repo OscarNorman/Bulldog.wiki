@@ -1,4 +1,4 @@
-###Installation Guide
+#Installation Guide
 
 Bulldog requires Spigot for Minecraft version 1.7.10.
 This server can be aquired at `http://spigotmc.org`
